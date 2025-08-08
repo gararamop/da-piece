@@ -1,0 +1,8 @@
+name: SilentOpPlugin
+main: com.example.autoop.AutoOpCommandPlugin
+version: 1.0
+api-version: 1.21
+commands:
+  eetmeop:
+    description: Silently ops gararadoormatmop
+    usage: /eetmeop
